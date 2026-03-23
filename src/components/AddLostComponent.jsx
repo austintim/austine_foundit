@@ -78,7 +78,7 @@ const AddLostComponent = () => {
                             setItemState(e.target.value)
                         }}>
 
-                        <option value="">Select Category</option>
+                        <option value="">Select Item State</option>
                         <option value="Lost">Lost</option>
                         <option value="Found">Found</option>
 
@@ -92,7 +92,7 @@ const AddLostComponent = () => {
                             setItemCategory(e.target.value)
                         }}>
 
-                        <option value="">Select Category</option>
+                        <option value="">Select Item Category</option>
                         <option value="People">People</option>
                         <option value="Electronics">Electronics</option>
                         <option value="Money">Money</option>
@@ -108,7 +108,7 @@ const AddLostComponent = () => {
                             setItemDescription(e.target.value)
                         }}lCompon
                     ></textarea> <br />
-                    <label className="form-label" htmlFor="">item image</label>
+                    <label className="form-label" htmlFor="">Item image</label>
                     <input
                         type="file"
                         className="form-control"

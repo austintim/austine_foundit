@@ -78,7 +78,7 @@ const AddFoundComponent = () => {
                             setItemState(e.target.value)
                         }}>
 
-                        <option value="">Select Category</option>
+                        <option value="">Select Item State</option>
                         <option value="Lost">Lost</option>
                         <option value="Found">Found</option>
 
@@ -92,7 +92,7 @@ const AddFoundComponent = () => {
                             setItemCategory(e.target.value)
                         }}>
 
-                        <option value="">Select Category</option>
+                        <option value="">Select Item Category</option>
                         <option value="People">People</option>
                         <option value="Electronics">Electronics</option>
                         <option value="Money">Money</option>
