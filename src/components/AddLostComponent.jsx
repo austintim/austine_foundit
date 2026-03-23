@@ -4,11 +4,11 @@ import { useState } from "react";
 const AddLostComponent = () => {
     // Use state variables
 
-    let [item_name, setitemName] = useState("")
-    let [item_description, setitemDescription] = useState("")
-    let [item_category, setitemCategory] = useState("")
+    let [item_name, setItemName] = useState("")
+    let [item_description, setItemDescription] = useState("")
+    let [item_category, setItemCategory] = useState("")
     let [item_state, setItemState] = useState("")
-    let [item_image, setitemImage] = useState("")
+    let [item_image, setItemImage] = useState("")
 
     // Loading state variables
 
@@ -68,7 +68,7 @@ const AddLostComponent = () => {
                         className="form-control"
                         value={item_name}
                         onChange={(e) => {
-                            setitemName(e.target.value)
+                            setItemName(e.target.value)
                         }} />
                     <br />
                     <select
@@ -85,18 +85,18 @@ const AddLostComponent = () => {
                     </select>
 
                     <br />
-                    <select
+                   <select
                         className="form-select"
                         value={item_category}
                         onChange={(e) => {
-                            setitemCategory(e.target.value)
+                            setItemCategory(e.target.value)
                         }}>
 
                         <option value="">Select Category</option>
-                        <option value="televisions">Televisions</option>
-                        <option value="phones">Phones</option>
-                        <option value="laptops">Laptops</option>
-                        <option value="accessories">Accessories</option>
+                        <option value="People">People</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Money">Money</option>
+                        <option value="Accessories">Accessories</option>
                     </select>
                     <br />
                     <textarea
@@ -105,7 +105,7 @@ const AddLostComponent = () => {
                         placeholder="Enter item Description"
                         value={item_description}
                         onChange={(e) => {
-                            setitemDescription(e.target.value)
+                            setItemDescription(e.target.value)
                         }}lCompon
                     ></textarea> <br />
                     <label className="form-label" htmlFor="">item image</label>
@@ -114,7 +114,7 @@ const AddLostComponent = () => {
                         className="form-control"
                         accept="image/*"
                         onChange={(e) => {
-                            setitemImage(e.target.files[0])
+                            setItemImage(e.target.files[0])
                         }} />
                     <br />
                     <button className="btn btn-outline-danger">Submit</button>
